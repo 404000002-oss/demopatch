@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DemoPatch — Play the change</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <strong class="brand"><span aria-hidden="true">◫</span> DemoPatch</strong>
+    <a href="https://github.com/404000002-oss/demopatch">GitHub ↗</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Play the change.</h1>
+      <p>Run the same steps in two versions of a webpage. Share the comparison with a link.</p>
+    </div>
+    <div class="toolbar" aria-label="Replay controls">
+      <button class="primary" id="replay">▶ Replay</button>
+      <button id="record">Record steps</button>
+      <button id="reset">Reset pages</button>
+      <button id="share">Copy share link</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div class="workspace">
+      <section class="panel">
+        <h2><span class="dot before"></span> Before</h2>
+        <iframe id="before" title="Before version"></iframe>
+      </section>
+      <section class="panel">
+        <h2><span class="dot after"></span> After</h2>
+        <iframe id="after" title="After version"></iframe>
+      </section>
+    </div>
+    <section class="steps" aria-label="Recorded steps">
+      <h2>Steps</h2>
+      <ol id="steps"></ol>
+    </section>
+    <details>
+      <summary>Use your own pages</summary>
+      <p>Enter paths to two DemoPatch-enabled pages hosted alongside this app. Use a test environment and sample data.</p>
+      <form id="pages">
+        <label>Before path <input required id="before-path" value="demo/before.html"></label>
+        <label>After path <input required id="after-path" value="demo/after.html"></label>
+        <button>Load pages</button>
+      </form>
+    </details>
+    <dialog id="share-dialog">
+      <form method="dialog">
+        <label>Copy this link <input id="share-url" readonly></label>
+        <button>Close</button>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>
