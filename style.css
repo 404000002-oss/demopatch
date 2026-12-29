@@ -1,0 +1,36 @@
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#121316;color:#f6f4ef;--surface:#1b1c21;--border:#363840;--muted:#b5b4bf;--accent:#d8fa86}
+*{box-sizing:border-box}
+body{margin:0}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding:18px max(24px,calc((100% - 1160px)/2))}
+.brand{font-size:1.12rem}
+.brand span{color:var(--accent);margin-right:6px}
+a{color:var(--accent)}
+main{width:min(1160px,calc(100% - 36px));margin:40px auto}
+h1{font-size:clamp(2.4rem,8vw,5rem);margin:0;letter-spacing:-.06em;line-height:1}
+.intro p,details p,#status{color:var(--muted)}
+.toolbar,form{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+.toolbar{margin-top:25px}
+button,input{border:1px solid #4b4e58;border-radius:7px;background:#272831;color:inherit;padding:9px 12px;font:inherit;min-height:40px}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.5}
+button.primary{background:var(--accent);color:#182009;border-color:var(--accent);font-weight:750}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#status{min-height:1.5em;margin:9px 0}
+.workspace{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.panel,.steps,details{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+h2{font-size:1rem;margin:0}
+.panel h2{padding:12px 15px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.before{background:#ffac91}
+.after{background:var(--accent)}
+iframe{width:100%;height:355px;display:block;border:0;border-top:1px solid var(--border);background:#e9ece5}
+.steps,details{margin-top:12px;padding:13px 15px}
+ol{margin:8px 0 0;padding-left:25px}
+li{padding:3px 0;overflow-wrap:anywhere}
+li.active{color:var(--accent)}
+summary{cursor:pointer}
+label{display:grid;gap:5px;min-width:0}
+input{width:100%}
+dialog{background:var(--surface);color:inherit;border:1px solid var(--border);border-radius:12px;width:min(560px,90vw)}
+dialog label{flex:1 1 240px}
+@media(max-width:640px){main{margin-top:24px}.workspace{grid-template-columns:1fr}iframe{height:335px}}
